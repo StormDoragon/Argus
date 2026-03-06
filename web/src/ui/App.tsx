@@ -130,7 +130,7 @@ export default function App() {
   return (
     <div style={{ fontFamily: "system-ui", maxWidth: 1100, margin: "0 auto", padding: 20 }}>
       <h1 style={{ marginBottom: 8 }}>Argus</h1>
-      <p style={{ marginTop: 0, color: "#555" }>Autonomous Repository Guardian & Security</p>
+      <p style={{ marginTop: 0, color: "#555" }}>Autonomous Repository Guardian &amp; Security</p>
 
       <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
         <input
